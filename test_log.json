@@ -1,0 +1,2 @@
+{"ts": "2026-07-19T12:27:58.036690+00:00", "level": "INF", "logger": "test_json", "message": "structured log", "stage": "slm", "request_id": "abc-123", "latency_ms": 12.5}
+{"ts": "2026-07-19T12:27:58.036690+00:00", "level": "WRN", "logger": "test_json", "message": "warning msg"}
